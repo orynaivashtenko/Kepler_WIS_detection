@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+/KeplerFiles/gaia_kepler_table_dr3.fits
+/WIS_Kepler_pipeline/runfiles/serial_p_planet_quick.py
+/WIS_Kepler_pipeline/local_config.ini
+/WIS_Kepler_pipeline/bsub_copy_paste.txt
+/WIS_Kepler_pipeline.zip
+/WIS_Kepler_pipeline/runfiles/check_who_did_not_run_efficiency.py
+.idea/
+/Other_Examples
+/AdditionalKeplerFiles/
+
